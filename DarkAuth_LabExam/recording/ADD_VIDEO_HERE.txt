@@ -1,0 +1,1 @@
+Place your short screen recording in this folder before pushing to GitHub.
